@@ -33,34 +33,99 @@ a problemas científicos y de ingeniería.
 
 ## Proyectos seleccionados
 
-### Modelamiento y sistemas dinámicos
+### Métodos numéricos para ecuaciones diferenciales
 
-Simulación numérica y visualización interactiva de
-modelos matemáticos descritos mediante ecuaciones
-diferenciales ordinarias.
+Estudio computacional de problemas de difusión,
+transporte y dinámica no lineal. Implementación
+y comparación de métodos numéricos, análisis
+de estabilidad y visualización interactiva
+de soluciones.
 
-### Análisis de series temporales
+**Tecnologías:** Python, NumPy, SciPy, Plotly y Quarto.
 
-Estudio del comportamiento térmico de un motor
-eléctrico mediante herramientas estadísticas y
-modelos de series temporales.
+[Explorar proyecto](https://anagundermann.github.io/metodos-numericos/) ·
+[Ver código fuente](https://github.com/anagundermann/metodos-numericos)
 
-### Optimización combinatoria
+---
 
-Implementación y visualización de algoritmos para
-problemas de grafos y aproximación al problema
-del viajante (TSP).
+### Dinámica de poblaciones: modelo depredador–presa
 
-### [Procesamiento de datos con DuckDB](https://github.com/anagundermann/tutorial-duckDB)
+Laboratorio interactivo para la exploración de
+sistemas de ecuaciones diferenciales ordinarias
+aplicados a la dinámica de poblaciones.
+
+Implementación del modelo clásico de Lotka–Volterra
+y su variante con crecimiento logístico de las presas,
+mediante simulación numérica, análisis de trayectorias
+y visualización del plano de fases.
+
+**Tecnologías:** Python, SciPy, NumPy, Dash y Plotly.
+
+**Autoría:** contribución individual al proyecto
+académico grupal Sistemas Dinámicos UV.
+
+---
+
+### Análisis de series temporales de un motor eléctrico
+
+Estudio estadístico del comportamiento térmico
+de un motor eléctrico, orientado al análisis
+de la evolución de la temperatura y la
+identificación de su meseta térmica.
+
+Aplicación de herramientas de análisis de
+series temporales y modelos ARMA.
+
+**Tecnologías:** R y herramientas estadísticas.
+
+---
+
+### GraphLab UV — Optimización combinatoria
+
+Laboratorio computacional interactivo para el
+estudio de algoritmos de grafos y métodos de
+aproximación al problema del viajante (TSP).
+
+Implementación del algoritmo de Kruskal,
+la aproximación mediante doble árbol y el
+algoritmo de Christofides, con comparación
+respecto de la solución óptima.
+
+Incluye visualización paso a paso de los algoritmos,
+fundamentos matemáticos y pruebas de implementación.
+
+**Tecnologías:** Python, Dash, Cytoscape y NetworkX.
+
+**Autoría:** proyecto individual.
+
+---
+
+### Procesamiento de datos con DuckDB
 
 Procesamiento de más de 5,8 millones de registros
-y comparación del rendimiento de distintas
-estrategias de consulta y almacenamiento.
+y evaluación comparativa del rendimiento de
+distintas estrategias de consulta y almacenamiento.
 
-### [Visualización interactiva de datos](https://github.com/anagundermann/visualizacion-plotly)
+Análisis de tiempos de ejecución utilizando
+archivos CSV y Parquet, consultas SQL y
+herramientas de procesamiento de datos en R.
 
-Desarrollo de visualizaciones interactivas para
-la exploración y el análisis de información.
+**Tecnologías:** R, SQL, DuckDB, dplyr y Parquet.
+
+[Ver repositorio](https://github.com/anagundermann/tutorial-duckDB)
+
+---
+
+### Visualización interactiva de datos
+
+Desarrollo de visualizaciones interactivas
+orientadas a la exploración y el análisis
+de información, mediante gráficos coordinados
+y mecanismos de selección de datos.
+
+**Tecnologías:** R y Plotly.
+
+[Ver repositorio](https://github.com/anagundermann/visualizacion-plotly)
 
 ## Idiomas
 
